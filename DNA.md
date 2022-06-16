@@ -98,15 +98,25 @@ Density. Changes species but appearance is the same, just with more or less stem
 
 #### sheathWidth
 
+
 ![animation-8](https://user-images.githubusercontent.com/4501/173993845-7d20a763-24ca-41a5-8b8d-3ccfaac39839.png)
+
 
 
 `6 -> 10 -> 14.706 -> 20`
 
 ### Shoots
 #### shootCount
+
+![animation-9](https://user-images.githubusercontent.com/4501/173995270-a1a88f63-0fcb-4452-925e-a5415a8b9338.png)
+
+
+`3.008 -> [3.208 -> 3.408 -> 3.708] -> 4.400 `
+
 #### shootLength
+
 _100.684 -> 153.212_
+
 ![animation](https://user-images.githubusercontent.com/4501/173982790-3877310a-64a2-495d-899a-259343657d31.png)
 
 
@@ -114,12 +124,65 @@ _100.684 -> 153.212_
 
 ### Leaves
 #### leafPosition
+
+![animation-10](https://user-images.githubusercontent.com/4501/173995763-3a73a887-4fba-48ff-8275-728f56acaf34.png)
+
+
+> 1.000 || 2.000
+
+Values outside of this range have no effect.
+
 #### leafLength
+Requires `leafChance` > 0
+
+![animation-12](https://user-images.githubusercontent.com/4501/173997691-6c6e2d57-e3c7-404e-87d2-dd9f57dac4e6.png)
+
+
+`10 -> 20 -> 30 -> 40 -> 50 -> 60`
+
+>  normRand(30,100)
+
 #### leafWidth
+Requires `leafChance` > 0
+
+![animation-13](https://user-images.githubusercontent.com/4501/173998571-50aa850e-81f8-46d6-b1f3-3998f08a20e9.png)
+
+
+
+`2 -> 5 -> 8 -> 13.124 -> 18 -> 22`
+
+
 #### leafChance
+
+![animation-11](https://user-images.githubusercontent.com/4501/173996853-5fbc645b-d382-4778-82ac-3bb74b224114.png)
+
+
+`0 -> 0.050 -> 0.1 -> 0.4 -> 1.0`
+
+        PAR.leafChance = randChoice([0, normRand(0,0.1), normRand(0,0.1)])
+
 #### leafType
+
+The first element is the only one that appears to have any noticeable effect. 
+
+![animation-14](https://user-images.githubusercontent.com/4501/174000143-dded73f2-f79a-4ab4-b546-1361c2cf2cc1.png)
+
+
+![animation-15](https://user-images.githubusercontent.com/4501/174000238-57e5252f-a28d-44a3-9f67-bcdb8afed982.png)
+
+
+[1-3,1,1]
+
+
+        PAR.leafType = randChoice([
+          [1,randint(2,5)],
+          [2,randint(3,7),randint(3,8)],
+          [2,randint(3,7),randint(3,8)],
+        ])
+
 #### leafColor
 
+![animation-16](https://user-images.githubusercontent.com/4501/174001519-10ce4603-a16b-4ecd-9e26-98fbea62186e.png)
 
 
 ### Branches
