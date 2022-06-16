@@ -186,6 +186,8 @@ The first element is the only one that appears to have any noticeable effect.
 
 
 ### Branches
+Branches aren't affecting for flowering plants.
+
 #### branchWidth
 #### branchTwist
 #### branchDepth
