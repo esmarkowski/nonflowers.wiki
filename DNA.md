@@ -54,12 +54,30 @@ Does nothing.
 
 #### pedicelLength
 
-
+Does nothing.
 
 ### Stems
 #### stemWidth
+
+![animation-7](https://user-images.githubusercontent.com/4501/173989868-149cfbf3-bb70-4551-b7ad-7c5f456d8770.png)
+
+> Range: Unlimited!
+
+
 #### stemBend
+
+![animation-6](https://user-images.githubusercontent.com/4501/173990343-908e721f-aa1f-451f-a829-09a08003e769.png)
+
+`4 -> 6 -> 10 -> 20`
+
+> Range: Unlimited!
+
 #### stemLength
+
+![animation-6](https://user-images.githubusercontent.com/4501/173991288-699e5d52-7489-429b-8f2e-1f7150c5152d.png)
+
+
+379.535
 #### stemCount
 
 
