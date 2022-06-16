@@ -80,13 +80,28 @@ Does nothing.
 379.535
 #### stemCount
 
+Density. Changes species but appearance is the same, just with more or less stems. 
+
+![animation-6](https://user-images.githubusercontent.com/4501/173992578-48c476d2-c389-449d-9440-d7ec219b6ebb.png)
+
+
+`4 -> 7 -> 9 -> 12`
 
 
 ### Sheath
 #### sheathLength
+
+![animation-7](https://user-images.githubusercontent.com/4501/173993316-36a4f894-ed16-4680-8d23-ab885340d3c6.png)
+
+
+`50 -> 76.645 -> 80 -> 90``
+
 #### sheathWidth
 
+![animation-8](https://user-images.githubusercontent.com/4501/173993845-7d20a763-24ca-41a5-8b8d-3ccfaac39839.png)
 
+
+`6 -> 10 -> 14.706 -> 20`
 
 ### Shoots
 #### shootCount
