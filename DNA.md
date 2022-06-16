@@ -2,7 +2,29 @@
 ## Flowering Plants
 Seed used in example: `1655346200829`
 ### Flowers
+
+
+### flowerOpenCurve
+
+![animation-18](https://user-images.githubusercontent.com/4501/174004222-3494eafa-af03-404f-bbb3-8b98c4617703.png)
+
+> curveCoeff0 - curveCoeff4
+
 #### flowerColor
+
+see `flowerColorCurve`
+
+### flowerColorCurve
+
+**curveCoeff00**
+
+![animation-20-curve00](https://user-images.githubusercontent.com/4501/174007376-96f82e99-3c3e-477e-a2a7-3c5e491eee36.png)
+
+**curveCoeff02**
+
+![animation-20-curve02](https://user-images.githubusercontent.com/4501/174007379-49f42d3d-8859-42ea-b2fc-20df1b3ee249.png)
+
+
 
 #### flowerChance
 Does nothing.
