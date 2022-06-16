@@ -1,6 +1,6 @@
 
 ## Flowering Plants
-
+Seed used in example: `1655346200829`
 ### Flowers
 #### flowerColor
 
@@ -9,15 +9,48 @@ Does nothing.
 
 #### flowerLength
 _50.867 -> 60 -> 70_
+
 ![animation-2](https://user-images.githubusercontent.com/4501/173984429-0dd89c72-ec22-48b7-8343-1c4405b39b59.png)
 
 
 #### flowerWidth
+
+![animation-3](https://user-images.githubusercontent.com/4501/173985498-ba7bc28e-5770-4fe8-a80a-916b90a563b0.png)
+
+> Banding Range: [15-21]
+Anything below or above changes the species of the plant. 
+
+For example: A value of 22 produces a similar plant
+
+![1655346200829- Beautiful Willow](https://user-images.githubusercontent.com/4501/173985704-63c1cffc-25c3-44f4-b581-b7e7f9913940.png)
+
+
 #### flowerPetal
 
+![animation-4](https://user-images.githubusercontent.com/4501/173986779-4f0959d8-0e7f-4f78-a0e4-7434c2271637.png)
+
+Tied to `flowerWidth`
+Math.round(mapval(PAR.flowerWidth,5,50,10,3))
+
+> Banding Range: [7.010-8.000]
+
 #### innerLength
+
+![animation-5](https://user-images.githubusercontent.com/4501/173987674-1ab35bf1-58a2-4fd6-8b44-5abdb1e8d4c0.png)
+
+> Range: Unlimited!
+
 #### innerWidth
+
+Does nothing.
+
 #### innerColor
+
+![animation-6](https://user-images.githubusercontent.com/4501/173989346-9e05679c-3d1d-4ca9-b2d4-287a7cbee511.png)
+
+
+> PAR.innerColor = {max:[56.876858472356915, 0.6794571303320864, 0.8808674960240792, 0.9454812634902758],
+          min: [26.876858472356915, 0.9681678051837611, 0.925441651833387, 0.7804628089874162]}
 
 #### pedicelLength
 
